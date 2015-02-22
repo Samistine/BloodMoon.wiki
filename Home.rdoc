@@ -203,7 +203,7 @@ chance: 14
 Setting enabled to true will enable the plugin for this world, when disabled none of the other options have any effect. Setting always-on to true will override the chance and force the blood moon to be active all of the time. The chance setting controls how often a blood moon will occur, this is a percentage so setting it to 100 will cause the blood moon to happen every night.
 
 Features
-chat-message
+  chat-message
 
   chat-message:
     enabled: true
