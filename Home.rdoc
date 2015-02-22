@@ -196,7 +196,7 @@ ll aspects of the blood moon can be configured, below is an example of a config 
       spawner-count: 6
       spawner-max-mobs: 8
 	  
-Enabling and Disabling
+=== Enabling and Disabling
   enabled: false
   always-on: false
   chance: 14
