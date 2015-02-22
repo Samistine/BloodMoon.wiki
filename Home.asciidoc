@@ -2,5 +2,7 @@ Welcome to the BloodMoon wiki!
 
 == Pages
 === Configuration
+* 444
+. 666
     -  [General overview on config](https://github.com/Samistine/BloodMoon/wiki/Config)
     -  [In-depth tutorial on configuring BloodMoon](https://github.com/Samistine/BloodMoon/wiki/Configuration)
