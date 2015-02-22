@@ -1,4 +1,4 @@
-= Welcome to the BloodMoon wiki! This is still a WIP, editors welcome
+== **Welcome to the BloodMoon wiki! This is still a WIP, editors welcome
 
 == Pages
 === Configuration
